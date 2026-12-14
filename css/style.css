@@ -40,6 +40,7 @@ p{margin:0 0 12px}
 .on .tab{top:-45px;height:46px;filter:none}
  
 /* ---------- cover ---------- */
+.photo img{filter:grayscale(1) contrast(1.1)}
 .cv{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
   padding:70px 24px 54px;text-align:center}
 .fileno{position:absolute;left:26px;top:22px;font-size:.85rem;color:#5a4521}
@@ -147,6 +148,8 @@ h3{margin:28px 0 8px;font-size:1.05rem;font-weight:400;border-bottom:1px solid v
 .taped::after{top:-8px;right:-22px;transform:rotate(40deg)}
 .tape-top::before{top:-14px;left:50%;margin-left:-33px;transform:rotate(-2deg)}
 .clipped::after{content:"";position:absolute;z-index:2;top:-24px;right:22px;width:22px;height:58px;
+  .clip-left::after{right:auto;left:24px;transform:rotate(-12deg)}
+  .clip-right::after{left:auto;right:24px;transform:rotate(12deg)}
   background:url("../resources/paperclip.svg") center/contain no-repeat;
   filter:drop-shadow(1px 2px 1px rgba(0,0,0,.3))}
  
